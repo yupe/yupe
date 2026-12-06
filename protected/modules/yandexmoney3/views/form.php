@@ -5,5 +5,5 @@
  */
 ?>
 <?= CHtml::form( Yii::app()->createUrl('/yandexmoney3/payment/init'), 'get') ?>
-<?= CHtml::hiddenField('order', $order->id); ?>
+<?= CHtml::hiddenField('order', $order->url); ?>
 <?= CHtml::endForm() ?>

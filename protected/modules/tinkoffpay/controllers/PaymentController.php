@@ -14,7 +14,7 @@ class PaymentController extends FrontController
      */
     public function actionInit($orderId)
     {
-        $order = Order::model()->findByPk($orderId);
+        $order = Order::model()->findByUrl($orderId);
         if (!$order) {
             Yii::app()->getUser()->setFlash(YFlashMessages::ERROR_MESSAGE,
                 Yii::t('PaymentModule.payment', 'Unknown request. Don\'t repeat it please!')
